@@ -4,10 +4,14 @@
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#050508;color:#e8e8f0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6}
 header{position:sticky;top:0;backdrop-filter:blur(14px);background:rgba(5,5,12,.85);border-bottom:1px solid #26263a;padding:14px 6vw;display:flex;justify-content:space-between;align-items:center;z-index:9}
-.logo{font-weight:900;font-size:1.4rem;letter-spacing:.5px}.logo b{color:#a855f7}.logo span{color:#38bdf8}
+.logo{font-weight:900;font-size:1.4rem;letter-spacing:.5px}
 nav a{color:#cbd5e1;text-decoration:none;margin-left:20px;font-weight:600}nav a:hover{color:#fff}
-.hero{padding:90px 6vw 70px;text-align:center;background:radial-gradient(700px 380px at 50% -10%,#7c3aed55,transparent),radial-gradient(600px 300px at 85% 20%,#0ea5e944,transparent)}
-.hero h1{font-size:clamp(2.6rem,8vw,5rem);margin:0;line-height:1.05}.grad{background:linear-gradient(90deg,#c084fc,#38bdf8,#f472b6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero{padding:48px 6vw 70px;text-align:center;background:#050508}
+.brand-logo{display:block;width:min(920px,100%);height:auto;object-fit:contain;margin:0 auto 34px}
+.hero h1{font-size:clamp(2.6rem,8vw,5rem);margin:0;line-height:1.05}
+.glow-text{background:linear-gradient(90deg,#2563eb,#dc2626,#eab308,#16a34a,#d4af37,#9333ea,#2563eb);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:glowMove 6s linear infinite;filter:drop-shadow(0 0 10px rgba(147,51,234,.55)) drop-shadow(0 0 22px rgba(37,99,235,.35))}
+@keyframes glowMove{0%{background-position:0% 50%}100%{background-position:300% 50%}}
+@media (prefers-reduced-motion:reduce){.glow-text{animation:none}}
 .hero p{max-width:720px;margin:22px auto;color:#b6b6c9;font-size:1.15rem}
 .btn{display:inline-block;padding:13px 28px;border-radius:999px;background:linear-gradient(90deg,#7c3aed,#2563eb);color:#fff;text-decoration:none;font-weight:800;margin:6px}
 .btn.ghost{background:transparent;border:1px solid #4c4c6d}
@@ -26,12 +30,12 @@ h2{font-size:2rem;margin:0 0 8px}.sub{color:#9a9ab0;margin-bottom:28px}
 footer{padding:36px 6vw;border-top:1px solid #26263a;text-align:center;color:#8b8ba3}
 footer b{color:#e8e8f0}
 </style></head><body>
-<header><div class="logo"><b>DHN</b> <span>Creationz</span></div>
+<header><div class="logo"><span class="glow-text">DHN Creationz</span></div>
 <nav><a href="#app">App</a><a href="#notice">Notice</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
 
 <div class="hero">
-  <img  src="1000189308_0_3dmn.png" alt="DHN CreationZ logo" width="180">
-<h1>Welcome to<br><span class="grad">DHN Creationz</span></h1>
+<img class="brand-logo" src="logo.png" alt="DHN Creationz — Create, Edit, Inspire" width="1672" height="941">
+<h1>Welcome to<br><span class="glow-text">DHN Creationz</span></h1>
 <p>We build smart, beautiful apps for students and everyone — an AI voice assistant that controls your phone by voice.</p>
 <a class="btn" href="#app">Explore Maya</a><a class="btn ghost" href="#notice">Latest Notice</a>
 </div>
@@ -49,7 +53,7 @@ footer b{color:#e8e8f0}
 
 <section id="about"><h2>About</h2><p class="sub">About the developer.</p>
 <div class="about">
-<p class="developer">DHN Creationz</p>
+<p class="developer"><span class="glow-text">DHN Creationz</span></p>
 <p>DHN Creationz builds apps for education purpose, and to make your work easier.</p>
 </div>
 </section>
@@ -58,5 +62,5 @@ footer b{color:#e8e8f0}
 <p>📧 <a href="mailto:d.h.n.creationz@gmail.com" style="color:#38bdf8">d.h.n.creationz@gmail.com</a></p>
 </section>
 
-<footer><b>DHN Creationz</b><br>Education purpose, and to make your work easier.</footer>
+<footer><b><span class="glow-text">DHN Creationz</span></b><br>Education purpose, and to make your work easier.</footer>
 </body></html>
