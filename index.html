@@ -27,6 +27,19 @@ h2{font-size:2rem;margin:0 0 8px}.sub{color:#9a9ab0;margin-bottom:28px}
 .about .developer{font-size:1.3rem;font-weight:900;color:#e8e8f0}
 footer{padding:36px 6vw;border-top:1px solid #26263a;text-align:center;color:#8b8ba3}
 footer b{color:#e8e8f0}
+.app-list{display:flex;flex-direction:column;gap:16px}
+.app-row{display:flex;flex-wrap:wrap;align-items:center;gap:16px;background:linear-gradient(160deg,#12121f,#0a0a14);border:1px solid #2a2a44;border-radius:20px;padding:18px}
+.app-row .app-logo{width:76px;height:76px;border-radius:18px;margin:0;flex:0 0 auto}
+.app-info{flex:1 1 220px;min-width:0}
+.app-info h3{margin:0 0 2px;font-size:1.25rem;color:#f472b6}
+.app-info p{margin:2px 0;color:#b6b6c9}
+.app-actions{margin-left:auto;text-align:center;flex:0 0 auto}
+.app-actions .download-btn{margin-top:0;padding:11px 26px}
+.view-details{flex:1 1 100%;color:#cfcfe0}
+.view-details summary{cursor:pointer;color:#93c5fd;font-weight:700;font-size:.92rem;padding:6px 0}
+.view-details ul{padding-left:20px;color:#cfcfe0}
+@media(max-width:560px){.app-row{gap:12px;padding:14px}.app-row .app-logo{width:60px;height:60px}.app-actions{margin-left:0}.app-actions .download-btn{padding:10px 18px}}
+
 </style></head><body>
 <header><div class="logo"><span class="glow-text">DHN Creationz</span></div>
 <nav><a href="#app">App</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
@@ -39,13 +52,16 @@ footer b{color:#e8e8f0}
 </div>
 
 <section id="app"><h2>Our App</h2><p class="sub">Made with passion, designed to be simple and powerful.</p>
-<div class="grid">
-<div class="card"><img class="app-logo" src="maya-logo.png" alt="Maya AI Voice Assistant app logo">
-<h3>Maya AI Voice Assistant</h3>
+<div class="app-list">
+<div class="app-row"><img class="app-logo" src="maya-logo.png" alt="Maya AI Voice Assistant app logo">
+<div class="app-info"><h3>Maya AI Voice Assistant</h3>
 <p class="version">Version 1.1 — Latest</p>
-<p>Talk to your phone. Maya listens, understands and performs tasks hands-free — in Hindi, English, Kannada and more. Made by <b>DHN Creationz</b> for education purpose, and to make your work easier.</p>
+<p>Talk to your phone — Maya listens, understands and performs tasks hands-free. Made by <b>DHN Creationz</b>.</p></div>
+<div class="app-actions"><a class="download-btn" href="Maya.apk" download>⬇ Download</a></div>
+<details class="view-details"><summary>View Details</summary>
+<p>Maya listens, understands and performs tasks hands-free — in Hindi, English, Kannada and more. Made by <b>DHN Creationz</b> for education purpose, and to make your work easier.</p>
 <ul><li>5 voice characters — Neo, Stonic, Maya, Aman, Lara</li><li>Calls, WhatsApp, YouTube, Maps by voice</li><li>Human-like memory and reminders</li><li>Confirm before send, buy or delete</li><li>Rapido/Uber booking, shopping help, Play Store updates</li></ul>
-<a class="download-btn" href="Maya.apk" download>⬇ Download Maya</a></div>
+</details></div>
 </div></section>
 
 <section id="about"><h2>About</h2><p class="sub">About the developer.</p>
